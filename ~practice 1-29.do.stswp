@@ -1,12 +1,14 @@
-cd "C:\Users\laxfr\Downloads"
-git clone https://github.com/rummie12/practice1.git
+**Into GitBash**
+cd "<folder where do file is>"
+git clone <repository>
 
+**into stata**
 cd "C:\Users\laxfr\Downloads\practice1"
 pwd
 
-**I am just practicing for fun**
-**this is great**
 
+
+**stata code at end to update repository**
 shell git add .
 shell git commit -m "Auto save from Stata"
 shell git push
@@ -15,4 +17,6 @@ program define gitpush
     shell git add .
     shell git commit -m "Auto commit: `c(current_date)' `c(current_time)'"
     shell git push
-end
+
+gitpush
+
